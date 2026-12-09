@@ -214,145 +214,204 @@ export default function Home() {
       {/* ================= SECTION ACCUEIL ================= */}
       <HomeSection />
 
-      {/* SECTION COMPÉTITIONS */}
-      <section id="competition" className={styles.about}>
-        <div className={styles.container}>
-          <div className={styles.textContent}>
-            <h2 className={styles.sectionTitle}>
-              Compétitions <span>& Distinctions</span>
-            </h2>
 
-            <p className={styles.intro}>
-              Participer à des compétitions technologiques m'a permis de mettre en pratique
-              mes compétences en analyse de données, intelligence artificielle,
-              développement logiciel et résolution de problèmes dans des environnements
-              exigeants et stimulants.
-            </p>
 
-            <div className={styles.timeline}>
-              {/* 01 — EXCEL PRODUCTIVITY */}
-              <div className={`${styles.timelineItem} ${styles.left}`}>
-                <div className={styles.timelineNode}>01</div>
-                <div className={styles.timelineCard}>
-                  <div className={styles.medallion}>
-                    <Image
-                      src="/images/certificat.jpg"
-                      alt="Excel Productivity Challenge"
-                      width={180}
-                      height={180}
-                      className={styles.medallionImg}
-                    />
-                    <span className={styles.medallionBadge}>🥈</span>
-                  </div>
-                  <div className={styles.timelineText}>
-                    <span className={styles.timelinePlace}>2ème Place</span>
-                    <h3>Excel Productivity Challenge</h3>
-                    <p>
-                      Distinguée lors de l'Ivo Egnana Tech Meeting organisé par
-                      <span className={styles.highlight}> Youth Computing</span>.
-                    </p>
-                    <p>
-                      Une compétition exigeante centrée sur l'analyse de données,
-                      la logique décisionnelle et la maîtrise avancée d'Excel.
-                    </p>
-                  </div>
-                </div>
-              </div>
+{/* SECTION COMPÉTITIONS */}
+<section id="competition" className={styles.about}>
+  <div className={styles.container}>
 
-              {/* 02 — CIRT MDG */}
-              <div className={`${styles.timelineItem} ${styles.right}`}>
-                <div className={styles.timelineNode}>02</div>
-                <div className={styles.timelineCard}>
-                  <div className={styles.medallion}>
-                    <Image
-                      src="/images/CTF.jpg"
-                      alt="Symposium National de la Cybersécurité"
-                      width={180}
-                      height={180}
-                      className={styles.medallionImg}
-                    />
-                    <span className={styles.medallionBadge}>🏆</span>
-                  </div>
-                  <div className={styles.timelineText}>
-                    <span className={styles.timelinePlace}>Prix de la Mixité</span>
-                    <h3>Symposium National de la Cybersécurité</h3>
-                    <p>
-                      Lauréate lors du Symposium organisé par <span className={styles.highlight}>CIRT-MDG</span>.
-                    </p>
-                    <p>
-                      Challenge de <span className={styles.highlight}>24h</span> : application intelligente pour
-                      <span className={styles.highlight}> l'agriculture à Madagascar</span> — détection des maladies du
-                      <span className={styles.highlight}> riz, manioc et maïs</span>.
-                    </p>
-                  </div>
-                </div>
-              </div>
+    <div className={styles.textContent}>
+      <span className={styles.sectionEyebrow}>
+        <span className={styles.eyebrowLine}></span>
+        MON PARCOURS
+      </span>
 
-              {/* 03 — SMART CITY */}
-              <div className={`${styles.timelineItem} ${styles.left}`}>
-                <div className={styles.timelineNode}>03</div>
-                <div className={styles.timelineCard}>
-                  <div className={styles.medallion}>
-                    <Image
-                      src="/images/shedevs.jpg"
-                      alt="Smart City Hackathon"
-                      width={180}
-                      height={180}
-                      className={styles.medallionImg}
-                    />
-                    <span className={styles.medallionBadge}>🚀</span>
-                  </div>
-                  <div className={styles.timelineText}>
-                    <span className={styles.timelinePlace}>Hackathon 24h</span>
-                    <h3>Smart City Hackathon</h3>
-                    <p>
-                      Hackathon intensif de <span className={styles.highlight}>24 heures</span> organisé par
-                      <span className={styles.highlight}> Youth Computing</span>.
-                    </p>
-                    <p>
-                      Conception d'un prototype pour la transformation de
-                      <span className={styles.highlight}> Fianarantsoa en Smart City</span>.
-                    </p>
-                  </div>
-                </div>
-              </div>
+      <h2 className={styles.sectionTitle}>
+        Compétitions <span>& Distinctions</span>
+      </h2>
 
-              {/* 04 — HACKATHON ENI */}
-              <div className={`${styles.timelineItem} ${styles.right}`}>
-                <div className={styles.timelineNode}>04</div>
-                <div className={styles.timelineCard}>
-                  <div className={styles.medallion}>
-                    <Image
-                      src="/images/Ako.jpg"
-                      alt="Hackathon interne ENI Fianarantsoa"
-                      width={180}
-                      height={180}
-                      className={styles.medallionImg}
-                    />
-                    <span className={styles.medallionBadge}>🏆</span>
-                  </div>
-                  <div className={styles.timelineText}>
-                    <span className={styles.timelinePlace}>Top 6 / 14 équipes</span>
-                    <h3>Hackathon interne — ENI Fianarantsoa</h3>
-                    <p>
-                      Participation au <span className={styles.highlight}>Dev Hunt</span>, organisé par
-                      <span className={styles.highlight}> l&apos;ENI Fianarantsoa</span>.
-                    </p>
-                    <p>
-                      Solution développée en <span className={styles.highlight}>24h</span> pour motiver les étudiants
-                      à poursuivre leurs projets.
-                    </p>
-                  </div>
-                </div>
-              </div>
+      <p className={styles.intro}>
+        Participer à des compétitions technologiques m'a permis de mettre
+        en pratique mes compétences en analyse de données, intelligence
+        artificielle, développement logiciel et résolution de problèmes
+        dans des environnements exigeants et stimulants.
+      </p>
+    </div>
+
+    <div className={styles.timelineWrapper}>
+      <div className={styles.timelineLine}></div>
+
+      <div className={styles.timeline}>
+
+        {/* COMPÉTITION 1 */}
+        <article className={`${styles.timelineItem} ${styles.itemTop}`}>
+          <div className={styles.timelinePoint}>01</div>
+
+          <div className={styles.timelineCard}>
+            <div className={styles.timelineImage}>
+              <Image
+                src="/images/third.jpeg"
+                alt="Madagascar Data Science Regional Hackathon"
+                fill
+                sizes="(max-width: 768px) 280px, 320px"
+                className={styles.cardImage}
+              />
+              <span className={styles.awardBadge}>🥉 3ème place</span>
             </div>
 
-            <a href="#projects" className={styles.btn}>
-              Découvrir mes projets →
-            </a>
+            <div className={styles.cardContent}>
+              <span className={styles.cardCategory}>DATA SCIENCE</span>
+              <h3>Madagascar Data Science Regional Hackathon 2026</h3>
+              <p>
+                Distinguée à la 3ème place avec l'équipe Quantix lors
+                du hackathon organisé par Hack4Dev dans le cadre de SakaITany.
+              </p>
+              <p>
+                Projet de classification de l'âge des bâtiments à partir
+                d'images satellitaires, avec entraînement sur Madrid et
+                test sur Amsterdam.
+              </p>
+            </div>
           </div>
-        </div>
-      </section>
+        </article>
+
+        {/* COMPÉTITION 2 */}
+        <article className={`${styles.timelineItem} ${styles.itemBottom}`}>
+          <div className={styles.timelinePoint}>02</div>
+
+          <div className={styles.timelineCard}>
+            <div className={styles.timelineImage}>
+              <Image
+                src="/images/certificat.jpg"
+                alt="Excel Productivity Challenge"
+                fill
+                sizes="(max-width: 768px) 280px, 320px"
+                className={styles.cardImage}
+              />
+              <span className={styles.awardBadge}>🥈 2ème place</span>
+            </div>
+
+            <div className={styles.cardContent}>
+              <span className={styles.cardCategory}>DATA ANALYSIS</span>
+              <h3>Excel Productivity Challenge</h3>
+              <p>
+                Distinguée lors de l'Ivo Egnana Tech Meeting organisé
+                par Youth Computing.
+              </p>
+              <p>
+                Une compétition axée sur l'analyse de données, la logique
+                décisionnelle et la maîtrise avancée d'Excel.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        {/* COMPÉTITION 3 */}
+        <article className={`${styles.timelineItem} ${styles.itemTop}`}>
+          <div className={styles.timelinePoint}>03</div>
+
+          <div className={styles.timelineCard}>
+            <div className={styles.timelineImage}>
+              <Image
+                src="/images/CTF.jpg"
+                alt="Symposium National de la Cybersécurité"
+                fill
+                sizes="(max-width: 768px) 280px, 320px"
+                className={styles.cardImage}
+              />
+              <span className={styles.awardBadge}>🏆 Prix de la Mixité</span>
+            </div>
+
+            <div className={styles.cardContent}>
+              <span className={styles.cardCategory}>CYBERSÉCURITÉ & IA</span>
+              <h3>Symposium National de la Cybersécurité</h3>
+              <p>
+                Lauréate lors du symposium organisé par CIRT-MDG.
+              </p>
+              <p>
+                Challenge de 24 heures : conception d'une application
+                intelligente pour l'agriculture malgache, capable de
+                détecter les maladies du riz, du manioc et du maïs.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        {/* COMPÉTITION 4 */}
+        <article className={`${styles.timelineItem} ${styles.itemBottom}`}>
+          <div className={styles.timelinePoint}>04</div>
+
+          <div className={styles.timelineCard}>
+            <div className={styles.timelineImage}>
+              <Image
+                src="/images/shedevs.jpg"
+                alt="Smart City Hackathon"
+                fill
+                sizes="(max-width: 768px) 280px, 320px"
+                className={styles.cardImage}
+              />
+              <span className={styles.awardBadge}>🚀 Hackathon 24h</span>
+            </div>
+
+            <div className={styles.cardContent}>
+              <span className={styles.cardCategory}>SMART CITY</span>
+              <h3>Smart City Hackathon</h3>
+              <p>
+                Participation à un hackathon de 24 heures organisé
+                par Youth Computing.
+              </p>
+              <p>
+                Réalisation d'un prototype visant à transformer
+                Fianarantsoa en une ville intelligente.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        {/* COMPÉTITION 5 */}
+        <article className={`${styles.timelineItem} ${styles.itemTop}`}>
+          <div className={styles.timelinePoint}>05</div>
+
+          <div className={styles.timelineCard}>
+            <div className={styles.timelineImage}>
+              <Image
+                src="/images/Ako.jpg"
+                alt="Hackathon interne ENI Fianarantsoa"
+                fill
+                sizes="(max-width: 768px) 280px, 320px"
+                className={styles.cardImage}
+              />
+              <span className={styles.awardBadge}>🏆 Top 6 / 14</span>
+            </div>
+
+            <div className={styles.cardContent}>
+              <span className={styles.cardCategory}>DÉVELOPPEMENT</span>
+              <h3>Hackathon interne — ENI Fianarantsoa</h3>
+              <p>
+                Participation au Dev Hunt organisé par l'ENI Fianarantsoa.
+              </p>
+              <p>
+                Développement en 24 heures d'une solution destinée
+                à motiver les étudiants à concrétiser leurs projets.
+              </p>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+
+    <div className={styles.buttonContainer}>
+      <a href="#projects" className={styles.btn}>
+        Découvrir mes projets <span>↗</span>
+      </a>
+    </div>
+
+  </div>
+</section>
+
+
+
 
       {/* SECTION SERVICES */}
       <section id="services" className={serviceStyles.services}>
@@ -555,46 +614,81 @@ export default function Home() {
 
         {/* PROJETS WEB & MOBILE */}
         <div className={projectStyles.projectCategory}>
-          <h3>💻 Développement Web & Mobile</h3>
+          <h3>🤖 Développement IA & Data</h3>
 
           <div className={projectStyles.projectsGrid}>
-            <div className={projectStyles.projectCard}>
-              <a href="/images/innov.png" target="_blank" rel="noopener noreferrer">
-                <img src="/images/innov.png" alt="Projet Web" style={{ cursor: "pointer" }} />
-              </a>
-              <h4>Application de Gestion de Commandes de Services Numériques pour l'entreprise INNOV-T</h4>
-              <p>
-                Développement d'une plateforme professionnelle en ligne permettant aux clients de commander des services numériques tels que la création de sites web, le design graphique et d'autres solutions digitales. L'application inclut une authentification sécurisée, un tableau de bord intuitif et un suivi de l'avancement des projets en temps réel pour garantir une expérience client fluide et transparente.
-              </p>
-              <div className={projectStyles.techStack}>Angular.js • Nest.js • MySQL</div>
-              <div className={projectStyles.projectButtons}>
-                <a href="https://github.com/A-Thecle/gestion_de_projets_et_commandes_de_services_numerique">
-                  <FaGithub className={projectStyles.icon} />GitHub
-                </a>
-                <a href="https://youtu.be/HwtGe_TCxcM">
-                  <FaYoutube className={projectStyles.icon} />Démo en direct
-                </a>
-              </div>
-            </div>
+          
+<div className={projectStyles.projectCard}>
+  <a href="/images/supply_chain.png" target="_blank" rel="noopener noreferrer">
+    <img
+      src="/images/supply_chain.png"
+      alt="Projet Optimisation de la chaîne d'approvisionnement"
+      style={{ cursor: "pointer" }}
+    />
+  </a>
 
-            <div className={projectStyles.projectCard}>
-              <a href="/images/fermes1.png" target="_blank" rel="noopener noreferrer">
-                <img src="/images/fermes1.png" alt="Projet Web" style={{ cursor: "pointer" }} />
-              </a>
-              <h4>Application de Gestion d'Exploitation Agricole</h4>
-              <p>
-                Développement d'une plateforme complète de gestion agricole permettant un suivi efficace du bétail, des calendriers de vaccination, des ventes de produits et des opérations d'alimentation animale. Le système aide à rationaliser les activités agricoles et à améliorer la productivité globale grâce à un suivi et une gestion organisés des données.
-              </p>
-              <div className={projectStyles.techStack}>Angular.js • Express.js • MySQL</div>
-              <div className={projectStyles.projectButtons}>
-                <a href="https://github.com/A-Thecle/Gestion_De_Ferme" target="_blank" rel="noopener noreferrer">
+  <h4>Optimisation de la Chaîne d'Approvisionnement et de la Logistique</h4>
+
+  <p>
+    Développement d'une solution intelligente d'analyse et d'optimisation
+    de la chaîne d'approvisionnement basée sur le Big Data et le Machine
+    Learning. Le projet vise à améliorer la gestion logistique grâce à
+    la prévision de la demande, la prédiction des retards de livraison,
+    la recommandation des moyens de transport et le suivi des indicateurs
+    clés de performance (KPI) à travers un tableau de bord interactif.
+  </p>
+
+  <div className={projectStyles.techStack}>
+    Python • Pandas • NumPy • Scikit-learn • Machine Learning • SQL • JS
+  </div>
+
+  <div className={projectStyles.projectButtons}>
+                <a href="https://github.com/A-Thecle/supplyChain" target="_blank" rel="noopener noreferrer">
                   <FaGithub className={projectStyles.icon} />GitHub
                 </a>
-                <a href="https://youtu.be/5PlJVJZ1xbU">
+                <a href="https://drive.google.com/file/d/1f6mJAOMlnuB_Ao_N7CFV0IXXdgN3Zxbr/view?usp=sharing">
                   <FaYoutube className={projectStyles.icon} />Démo en direct
                 </a>
               </div>
-            </div>
+</div>
+
+
+           
+<div className={projectStyles.projectCard}>
+  <a href="/images/pipeline ETL.png" target="_blank" rel="noopener noreferrer">
+    <img
+      src="/images/pipeline ETL.png"
+      alt="Projet DataFlow - Pipeline ETL"
+      style={{ cursor: "pointer" }}
+    />
+  </a>
+
+  <h4>DataFlow – Pipeline ETL pour l'Intégration et la Centralisation des Données</h4>
+
+  <p>
+    Conception et mise en œuvre de DataFlow, une solution de traitement
+    et d'intégration des données permettant d'automatiser leur extraction,
+    leur transformation et leur chargement (ETL). Le projet vise à
+    centraliser des données provenant de différentes sources, à améliorer
+    leur qualité et leur cohérence, puis à les organiser dans une base
+    de données centralisée afin de faciliter leur exploitation et leur
+    analyse.
+  </p>
+
+  <div className={projectStyles.techStack}>
+    Python • SQL • PostgreSQL • Pandas • ETL • Data Engineering • HTML • JS
+  </div>
+
+   <div className={projectStyles.projectButtons}>
+                <a href="https://github.com/A-Thecle/pipeline-etl-project" target="_blank" rel="noopener noreferrer">
+                  <FaGithub className={projectStyles.icon} />GitHub
+                </a>
+                <a href="https://drive.google.com/file/d/12kDoHBiIk8vnR8hBnvLKXhf6fuw2vW7f/view?usp=drivesdk">
+                  <FaYoutube className={projectStyles.icon} />Démo en direct
+                </a>
+              </div>
+</div>
+
           </div>
 
           <div className={projectStyles.seeAll}>

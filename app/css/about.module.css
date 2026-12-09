@@ -1,423 +1,323 @@
-/* ================= ABOUT SECTION ================= */
+
+/* ==============================
+   SECTION COMPÉTITIONS
+============================== */
+
 .about {
-  position: relative;
-  min-height: 85vh;
-  display: flex;
-  align-items: center;
-  background: #0a1a2f;
-  overflow-x: hidden;
-  padding: 100px 5% 80px;
-}
-
-.about::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background: radial-gradient(circle at 80% 20%, rgba(0, 212, 255, 0.06) 0%, transparent 60%);
-  pointer-events: none;
-}
-
-.container {
-  display: flex;
-  justify-content: center;
-  max-width: 1200px;
-  margin: 0 auto;
-  width: 100%;
-}
-
-.textContent {
-  max-width: 950px;
-  width: 100%;
-}
-
-.textContent h2,
-.sectionTitle {
-  font-size: 3rem;
-  font-weight: bold;
-  letter-spacing: -1px;
-  margin-bottom: 1rem;
-  text-align: center;
-  background: linear-gradient(90deg, #ffffff 0%, #e0e0e0 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
-
-.sectionTitle span {
-  background: linear-gradient(90deg, #00d4ff, #00aaff);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
-
-.intro {
-  text-align: center;
-  font-size: 1.1rem;
-  line-height: 1.6;
-  color: #d0d8e0;
-  margin-bottom: 3rem;
-  max-width: 700px;
-  margin-left: auto;
-  margin-right: auto;
-}
-
-.highlight {
-  color: #00d4ff;
-  font-weight: 600;
-  position: relative;
-  display: inline-block;
-  transition: all 0.3s ease;
-}
-
-.highlight:hover {
-  text-shadow: 0 0 8px rgba(0, 212, 255, 0.5);
-}
-
-/* ================= TIMELINE ================= */
-
-.timeline {
-  position: relative;
-  padding: 40px 0;
-}
-
-/* Ligne centrale lumineuse */
-.timeline::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 3px;
-  height: 100%;
-  background: linear-gradient(180deg, transparent, #00d4ff, #38bdf8, #00d4ff, transparent);
-  box-shadow: 0 0 15px rgba(0, 212, 255, 0.5);
-}
-
-.timelineItem {
-  position: relative;
-  width: 50%;
-  padding: 0 50px 70px;
-  opacity: 0;
-}
-
-.timelineItem.left {
-  left: 0;
-  animation: slideInLeft 0.7s ease forwards;
-}
-
-.timelineItem.right {
-  left: 50%;
-  animation: slideInRight 0.7s ease forwards;
-}
-
-@keyframes slideInLeft {
-  from { opacity: 0; transform: translateX(-60px); }
-  to   { opacity: 1; transform: translateX(0); }
-}
-
-@keyframes slideInRight {
-  from { opacity: 0; transform: translateX(60px); }
-  to   { opacity: 1; transform: translateX(0); }
-}
-
-/* Nœud numéroté sur la ligne */
-.timelineNode {
-  position: absolute;
-  top: 0;
-  width: 54px;
-  height: 54px;
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-weight: 800;
-  font-size: 18px;
-  color: #0a1a2f;
-  background: linear-gradient(135deg, #00d4ff, #38bdf8);
-  box-shadow: 0 0 0 6px rgba(10, 26, 47, 1), 0 0 20px rgba(0, 212, 255, 0.6);
-  z-index: 3;
-  animation: pulseNode 2.5s ease-in-out infinite;
-}
-
-.left .timelineNode {
-  right: -27px;
-}
-
-.right .timelineNode {
-  left: -27px;
-}
-
-@keyframes pulseNode {
-  0%, 100% { box-shadow: 0 0 0 6px rgba(10, 26, 47, 1), 0 0 20px rgba(0, 212, 255, 0.6); }
-  50%      { box-shadow: 0 0 0 6px rgba(10, 26, 47, 1), 0 0 35px rgba(0, 212, 255, 0.95); }
-}
-
-/* Carte (contenu en colonne, centré, image en grand) */
-.timelineCard {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 18px;
-  background: rgba(255, 255, 255, 0.04);
-  border: 1px solid rgba(0, 212, 255, 0.15);
-  border-radius: 24px;
-  padding: 30px;
-  backdrop-filter: blur(15px);
-  transition: all 0.4s ease;
-  text-align: center;
-  position: relative;
+  padding: 100px 0;
   overflow: hidden;
 }
 
-.timelineCard::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 2px;
-  background: linear-gradient(90deg, transparent, #00d4ff, transparent);
-  transform: translateX(-100%);
-  transition: transform 0.6s ease;
+.container {
+  width: min(1200px, 90%);
+  margin: 0 auto;
 }
 
-.timelineCard:hover::before {
-  transform: translateX(100%);
+.textContent {
+  max-width: 750px;
+  margin-bottom: 75px;
+}
+
+.sectionEyebrow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #00c6e8;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 18px;
+}
+
+.eyebrowLine {
+  width: 35px;
+  height: 2px;
+  background: #00c6e8;
+}
+
+.sectionTitle {
+  font-size: clamp(2rem, 4vw, 3.3rem);
+  font-weight: 800;
+  line-height: 1.15;
+  margin-bottom: 22px;
+  color: #f5f7fb;
+}
+
+.sectionTitle span {
+  color: #00c6e8;
+}
+
+.intro {
+  color: #a7b1c2;
+  font-size: 1rem;
+  line-height: 1.8;
+  max-width: 680px;
+}
+
+/* ==============================
+   TIMELINE HORIZONTALE
+============================== */
+
+.timelineWrapper {
+  position: relative;
+  width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 20px 0 30px;
+  scrollbar-width: thin;
+  scrollbar-color: #00c6e8 #17243a;
+}
+
+.timelineWrapper::-webkit-scrollbar {
+  height: 6px;
+}
+
+.timelineWrapper::-webkit-scrollbar-track {
+  background: #17243a;
+  border-radius: 10px;
+}
+
+.timelineWrapper::-webkit-scrollbar-thumb {
+  background: #00c6e8;
+  border-radius: 10px;
+}
+
+.timeline {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(250px, 1fr));
+  gap: 25px;
+  min-width: 1350px;
+  padding: 0 10px;
+}
+
+.timelineLine {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #00c6e8,
+    #4565a5,
+    transparent
+  );
+  opacity: 0.7;
+}
+
+/* ==============================
+   ÉTAPES
+============================== */
+
+.timelineItem {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.itemTop {
+  padding-bottom: 55px;
+  justify-content: flex-start;
+}
+
+.itemBottom {
+  padding-top: 55px;
+  justify-content: flex-end;
+}
+
+.timelinePoint {
+  position: absolute;
+  left: 50%;
+  z-index: 2;
+  width: 42px;
+  height: 42px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transform: translateX(-50%);
+  border-radius: 50%;
+  background: #071426;
+  border: 2px solid #00c6e8;
+  color: #00c6e8;
+  font-size: 0.8rem;
+  font-weight: 800;
+  box-shadow: 0 0 20px rgba(0, 198, 232, 0.2);
+}
+
+.itemTop .timelinePoint {
+  bottom: -21px;
+}
+
+.itemBottom .timelinePoint {
+  top: -21px;
+}
+
+/* ==============================
+   CARTES
+============================== */
+
+.timelineCard {
+  width: 100%;
+  height: 440px;
+  overflow: hidden;
+  border: 1px solid rgba(130, 160, 200, 0.16);
+  border-radius: 18px;
+  background: linear-gradient(145deg, #111f35, #0b1729);
+  transition: transform 0.3s ease, border-color 0.3s ease,
+    box-shadow 0.3s ease;
 }
 
 .timelineCard:hover {
-  transform: translateY(-8px);
-  border-color: #00d4ff;
-  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35), 0 0 30px rgba(0, 212, 255, 0.25);
+  transform: translateY(-7px);
+  border-color: rgba(0, 198, 232, 0.65);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
 }
 
-/* Médaillon image - GRAND FORMAT */
-.medallion {
+.timelineImage {
   position: relative;
-  flex-shrink: 0;
-  width: 180px;
-  height: 180px;
-}
-
-.medallionImg {
-  width: 180px;
-  height: 180px;
-  border-radius: 50%;
-  object-fit: cover;
-  border: 4px solid #00d4ff;
-  box-shadow: 0 0 25px rgba(0, 212, 255, 0.5);
-}
-
-.medallionBadge {
-  position: absolute;
-  bottom: -8px;
-  right: -8px;
-  font-size: 34px;
-  background: #0a1a2f;
-  border-radius: 50%;
-  width: 56px;
-  height: 56px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  box-shadow: 0 0 15px rgba(0, 212, 255, 0.55);
-}
-
-/* Texte */
-.timelineText {
   width: 100%;
+  height: 175px;
+  overflow: hidden;
+  background: #17243a;
 }
 
-.timelinePlace {
-  display: inline-block;
-  font-size: 0.8rem;
-  font-weight: 700;
-  color: #0a1a2f;
-  background: linear-gradient(135deg, #00d4ff, #38bdf8);
-  padding: 4px 14px;
-  border-radius: 20px;
-  margin-bottom: 10px;
-  letter-spacing: 0.5px;
+.cardImage {
+  object-fit: cover;
+  transition: transform 0.5s ease;
 }
 
-.timelineText h3 {
+.timelineCard:hover .cardImage {
+  transform: scale(1.06);
+}
+
+.awardBadge {
+  position: absolute;
+  z-index: 1;
+  bottom: 12px;
+  left: 12px;
+  padding: 7px 11px;
+  border-radius: 30px;
+  background: rgba(5, 15, 30, 0.88);
+  border: 1px solid rgba(255, 255, 255, 0.15);
   color: #fff;
-  font-size: 1.25rem;
-  font-weight: 600;
+  font-size: 0.72rem;
+  font-weight: 700;
+  backdrop-filter: blur(8px);
+}
+
+.cardContent {
+  padding: 18px;
+}
+
+.cardCategory {
+  display: inline-block;
+  color: #00c6e8;
+  font-size: 0.65rem;
+  font-weight: 800;
+  letter-spacing: 1.5px;
   margin-bottom: 10px;
 }
 
-.timelineText p {
-  color: #d0d8e0;
-  font-size: 0.92rem;
+.cardContent h3 {
+  color: #f5f7fb;
+  font-size: 1rem;
+  line-height: 1.4;
+  font-weight: 750;
+  margin-bottom: 12px;
+}
+
+.cardContent p {
+  color: #a7b1c2;
+  font-size: 0.78rem;
   line-height: 1.6;
   margin-bottom: 8px;
 }
 
-/* ================= BOUTON ================= */
+/* ==============================
+   BOUTON
+============================== */
+
+.buttonContainer {
+  display: flex;
+  justify-content: center;
+  margin-top: 55px;
+}
 
 .btn {
   display: inline-flex;
   align-items: center;
-  justify-content: center;
   gap: 12px;
-  margin-top: 2rem;
-  padding: 12px 32px;
-  font-size: 0.95rem;
-  font-weight: 600;
-  color: white;
-  color: white;
-  background: linear-gradient(135deg, #00d4ff 0%, #0099ff 100%);
-  border-radius: 50px;
+  padding: 14px 25px;
+  border: 1px solid #00c6e8;
+  border-radius: 8px;
+  color: #00c6e8;
   text-decoration: none;
-  transition: all 0.4s ease;
-  box-shadow: 0 8px 25px rgba(0, 212, 255, 0.25);
-  width: fit-content;
-  margin-left: auto;
-  margin-right: auto;
+  font-size: 0.9rem;
+  font-weight: 700;
+  transition: all 0.3s ease;
 }
 
 .btn:hover {
+  background: #00c6e8;
+  color: #071426;
   transform: translateY(-3px);
-  box-shadow: 0 15px 40px rgba(0, 212, 255, 0.4);
-  background: linear-gradient(135deg, #00f0ff 0%, #00d4ff 100%);
 }
 
-/* ================= RESPONSIVE ================= */
-
-@media (max-width: 900px) {
-  .timeline::before {
-    left: 24px;
-  }
-
-  .timelineItem,
-  .timelineItem.left,
-  .timelineItem.right {
-    width: 100%;
-    left: 0;
-    padding: 0 0 60px 65px;
-  }
-
-  .left .timelineNode,
-  .right .timelineNode {
-    left: -3px;
-    right: auto;
-  }
-
-  .medallion {
-    width: 150px;
-    height: 150px;
-  }
-
-  .medallionImg {
-    width: 150px;
-    height: 150px;
-  }
-
-  .medallionBadge {
-    width: 48px;
-    height: 48px;
-    font-size: 28px;
-  }
-}
+/* ==============================
+   RESPONSIVE
+============================== */
 
 @media (max-width: 768px) {
   .about {
-    padding: 60px 5% 40px;
-    min-height: auto;
-  }
-
-  .sectionTitle {
-    font-size: 2rem;
-  }
-
-  .intro {
-    font-size: 0.9rem;
-    margin-bottom: 2rem;
-  }
-
-  .timelineCard {
-    padding: 22px;
-  }
-
-  .timelineText h3 {
-    font-size: 1.1rem;
-  }
-
-  .timelineText p {
-    font-size: 0.85rem;
-  }
-
-  .btn {
-    padding: 10px 24px;
-    font-size: 0.85rem;
-    width: 100%;
-  }
-}
-
-@media (max-width: 480px) {
-  .about {
-    padding: 50px 4% 30px;
-  }
-
-  .sectionTitle {
-    font-size: 1.6rem;
-  }
-
-  .intro {
-    font-size: 0.8rem;
-  }
-
-  .medallion {
-    width: 120px;
-    height: 120px;
-  }
-
-  .medallionImg {
-    width: 120px;
-    height: 120px;
-  }
-
-  .medallionBadge {
-    width: 40px;
-    height: 40px;
-    font-size: 22px;
-  }
-
-  .timelineCard {
-    padding: 16px;
-    gap: 14px;
-  }
-
-  .timelineNode {
-    width: 44px;
-    height: 44px;
-    font-size: 15px;
-  }
-}
-
-@media (min-width: 1400px) {
-  .container {
-    max-width: 1400px;
+    padding: 70px 0;
   }
 
   .textContent {
-    max-width: 1100px;
+    margin-bottom: 40px;
   }
 
-  .medallion {
-    width: 200px;
-    height: 200px;
+  .timelineWrapper {
+    padding: 10px 0 25px;
   }
 
-  .medallionImg {
-    width: 200px;
-    height: 200px;
+  .timeline {
+    grid-template-columns: repeat(5, 270px);
+    min-width: 0;
+    gap: 18px;
   }
 
-  .timelineText h3 {
-    font-size: 1.4rem;
+  .timelineLine {
+    top: 20px;
+    left: 20px;
+    width: calc(100% - 40px);
   }
 
-  .timelineText p {
-    font-size: 1.05rem;
+  .timelineItem,
+  .itemTop,
+  .itemBottom {
+    padding: 0;
+    justify-content: flex-start;
+  }
+
+  .timelinePoint,
+  .itemTop .timelinePoint,
+  .itemBottom .timelinePoint {
+    position: relative;
+    top: auto;
+    bottom: auto;
+    left: auto;
+    transform: none;
+    margin-bottom: 18px;
+  }
+
+  .timelineCard {
+    height: 440px;
+  }
+
+  .buttonContainer {
+    margin-top: 35px;
   }
 }
